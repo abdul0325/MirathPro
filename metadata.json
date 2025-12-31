@@ -1,0 +1,8 @@
+{
+  "name": "Mirath Pro",
+  "description": "Professional Islamic Inheritance Calculator with AI-powered legal explanations, document analysis, and property visualization.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
